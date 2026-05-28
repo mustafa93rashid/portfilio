@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Mustafa Rashid | Case Study - FinTech Dashboard</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#7C5CFF", 
+                        "background-light": "#f5f6f8",
+                        "background-dark": "#0A0A0A", 
+                        "surface-dark": "#161616",
+                        "border-dark": "#262626",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"],
+                        "sans": ["Inter", "sans-serif"],
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Space Grotesk', sans-serif;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 overflow-x-hidden">
+<!-- Navigation -->
+<header class="sticky top-0 z-50 flex items-center justify-between whitespace-nowrap border-b border-border-dark bg-background-dark/80 backdrop-blur-md px-6 py-4 lg:px-10">
+<div class="flex items-center gap-4 text-white">
+<div class="flex items-center justify-center size-8 rounded bg-primary text-white">
+<span class="material-symbols-outlined !text-[20px]" style="">code</span>
+</div>
+<h2 class="text-white text-lg font-bold leading-tight tracking-tight" style="">Mustafa Rashid</h2>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-slate-300 hover:text-white text-sm font-medium transition-colors" href="/" style="">Home</a>
+<a class="text-slate-300 hover:text-white text-sm font-medium transition-colors" href="/#about" style="">About</a>
+<a class="text-slate-300 hover:text-white text-sm font-medium transition-colors" href="/#expertise" style="">Expertise</a>
+<a class="text-primary hover:text-primary text-sm font-medium transition-colors border-b-2 border-primary" href="#work" style="">Work</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="hidden md:flex h-10 items-center justify-center rounded-lg bg-primary px-5 text-sm font-bold text-white transition-all hover:bg-primary/90 focus:ring-2 focus:ring-primary/50 focus:ring-offset-2 focus:ring-offset-background-dark" style="">
+                    Start a Project
+                </button>
+<button class="md:hidden text-white" style="">
+<span class="material-symbols-outlined" style="">menu</span>
+</button>
+</div>
+</header>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="max-w-[1920px] mx-auto px-8 lg:px-20 py-16 lg:py-24">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+<div class="space-y-8">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 border border-primary/20 text-primary text-xs font-bold uppercase tracking-widest">
+                        Case Study: Fintech
+                    </div>
+<h1 class="text-5xl lg:text-7xl font-bold leading-[1.1] tracking-tight">
+                        FinTech Dashboard <br/> <span class="text-primary">Redesign</span>
+</h1>
+<p class="text-slate-400 text-lg lg:text-xl max-w-xl leading-relaxed">
+                        Revolutionizing digital asset management through a high-performance, intuitive interface that drives user engagement and simplifies complex financial data.
+                    </p>
+<div class="flex gap-4">
+<button class="bg-primary text-white px-8 py-4 rounded-xl font-bold flex items-center gap-2 hover:translate-y-[-2px] transition-all">
+                            View Live Project <span class="material-symbols-outlined text-sm">open_in_new</span>
+</button>
+</div>
+</div>
+<div class="relative group">
+<div class="absolute -inset-4 bg-primary/20 rounded-3xl blur-2xl group-hover:bg-primary/30 transition-all"></div>
+<img alt="Fintech Dashboard Preview" class="relative rounded-2xl border border-white/10 shadow-2xl w-full object-cover aspect-[4/3]" data-alt="Sleek dark mode financial dashboard with charts and data visualizations" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD2MUJVuqABwirMjihKTzx4YU1f3yn96f0tUlI4LVqUPAojnQtw6n5eNQumORvFXYw0YQPEinY-tKwYIMN3DrdGJFFeszMJmZ496A8EXhBjj1K1UUdIY_I33LZzK7dQVA3CYt3RoMjEUOoVWYp8GcF0HroUnTMoLp00KxQWBQK3QRNrEmuP_o0cwW_LzIHgZMLGi5GvUlmckyn2p_mTbC5gdKboZFX8jG9jZkD_CoSQQ1QKgp1836NfRUmdLS12Cemge0IdDnf-NLgd"/>
+</div>
+</div>
+</section>
+<!-- Overview Section -->
+<section class="bg-white/[0.02] border-y border-white/5 py-24">
+<div class="max-w-[1920px] mx-auto px-8 lg:px-20">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-16">
+<div class="lg:col-span-7 space-y-6">
+<h2 class="text-3xl font-bold">The Challenge</h2>
+<div class="space-y-4 text-slate-400 text-lg leading-relaxed">
+<p>The existing platform struggled with complex data visualization and high churn rates. Users found it difficult to navigate between different asset classes, and the loading times for real-time market data were causing significant friction.</p>
+<p>The goal was to simplify the user journey without sacrificing depth, creating a professional-grade tool that felt accessible to both casual investors and power users.</p>
+</div>
+</div>
+<div class="lg:col-span-5">
+<div class="glass-card rounded-2xl p-8 space-y-8">
+<h3 class="text-xl font-bold border-b border-white/10 pb-4">Project Info</h3>
+<div class="grid grid-cols-2 gap-8">
+<div>
+<p class="text-xs font-bold uppercase text-primary mb-1 tracking-widest">Client</p>
+<p class="text-slate-200">Nexus Capital</p>
+</div>
+<div>
+<p class="text-xs font-bold uppercase text-primary mb-1 tracking-widest">Role</p>
+<p class="text-slate-200">Lead Web Developer</p>
+</div>
+<div>
+<p class="text-xs font-bold uppercase text-primary mb-1 tracking-widest">Timeline</p>
+<p class="text-slate-200">4 Months (2023)</p>
+</div>
+<div>
+<p class="text-xs font-bold uppercase text-primary mb-1 tracking-widest">Services</p>
+<p class="text-slate-200">UI/UX, Frontend, API Integration</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Strategy & Solution -->
+<section class="max-w-[1920px] mx-auto px-8 lg:px-20 py-24">
+<div class="text-center mb-16 space-y-4">
+<h2 class="text-4xl font-bold">Strategy &amp; Solution</h2>
+<p class="text-slate-400 max-w-2xl mx-auto">We implemented a modular design system and a high-performance React-based frontend to handle massive data streams efficiently.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="glass-card p-8 rounded-2xl hover:border-primary/50 transition-colors">
+<div class="w-12 h-12 bg-primary/20 rounded-xl flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-primary">speed</span>
+</div>
+<h3 class="text-xl font-bold mb-3">Real-time Performance</h3>
+<p class="text-slate-400 leading-relaxed">Leveraged WebSocket integration for zero-latency market updates, ensuring traders have the most accurate data at all times.</p>
+</div>
+<div class="glass-card p-8 rounded-2xl hover:border-primary/50 transition-colors">
+<div class="w-12 h-12 bg-primary/20 rounded-xl flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-primary">grid_view</span>
+</div>
+<h3 class="text-xl font-bold mb-3">Modular Layout</h3>
+<p class="text-slate-400 leading-relaxed">Created a customizable grid system where users can pin their most important assets and metrics to their personal dashboard.</p>
+</div>
+<div class="glass-card p-8 rounded-2xl hover:border-primary/50 transition-colors">
+<div class="w-12 h-12 bg-primary/20 rounded-xl flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-primary">security</span>
+</div>
+<h3 class="text-xl font-bold mb-3">Military-Grade Security</h3>
+<p class="text-slate-400 leading-relaxed">Integrated multi-factor authentication and end-to-end encryption for all transaction data and user communications.</p>
+</div>
+</div>
+</section>
+<!-- Results & Impact -->
+<section class="max-w-[1920px] mx-auto px-8 lg:px-20 py-16">
+<div class="bg-primary rounded-[2rem] p-12 lg:p-20 overflow-hidden relative">
+<div class="absolute top-0 right-0 w-1/2 h-full bg-white/5 skew-x-[-20deg] translate-x-1/2"></div>
+<div class="relative z-10">
+<h2 class="text-white text-3xl lg:text-4xl font-bold mb-12">Project Results &amp; Impact</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
+<div class="space-y-2">
+<p class="text-white/60 text-sm font-bold uppercase tracking-widest">Engagement</p>
+<p class="text-white text-5xl font-bold">+40%</p>
+<p class="text-white/80 text-sm">Increase in daily active users</p>
+</div>
+<div class="space-y-2">
+<p class="text-white/60 text-sm font-bold uppercase tracking-widest">Load Times</p>
+<p class="text-white text-5xl font-bold">1.2s</p>
+<p class="text-white/80 text-sm">Average page load speed</p>
+</div>
+<div class="space-y-2">
+<p class="text-white/60 text-sm font-bold uppercase tracking-widest">Conversion</p>
+<p class="text-white text-5xl font-bold">25%</p>
+<p class="text-white/80 text-sm">Boost in account upgrades</p>
+</div>
+<div class="space-y-2">
+<p class="text-white/60 text-sm font-bold uppercase tracking-widest">Retention</p>
+<p class="text-white text-5xl font-bold">92%</p>
+<p class="text-white/80 text-sm">User satisfaction rate</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Visual Showcase -->
+<section class="max-w-[1920px] mx-auto px-8 lg:px-20 py-24 space-y-20">
+<div class="space-y-4">
+<h2 class="text-3xl font-bold">Visual Showcase</h2>
+<div class="h-1 w-20 bg-primary rounded-full"></div>
+</div>
+<div class="space-y-24">
+<div class="glass-card rounded-3xl p-4 lg:p-8">
+<img alt="Dashboard Dark Mode" class="rounded-2xl w-full object-cover" data-alt="Detailed view of the dark mode analytics dashboard with charts" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAxgUrdb4uP3lFWw7u4Hae1Cnt5cfjltxHViqpz-t3kEeqtBaEoBEbijFOP42K5y1QG04kseWG3kdjAPlO_i8cOrzA5I8bGGg96kUWnThcLM65W3q7GhmY0LegVcseehdP_grsVjeeRQzFU3mcqKlqqgg2HR3J5fKyK70kUG8sGcnlRloMScXGkJ6KzIIRKcJBJ4fIbEDQC0yGAuTyQzmDtcZMRiPemrT2qwV2y3nFTPHku79Su--QW_aYyEilhh8QRxBo6wXe7q8gA"/>
+<p class="text-center mt-6 text-slate-400 font-medium">Core Analytics Dashboard View</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+<div class="glass-card rounded-3xl p-4 lg:p-8">
+<img alt="Mobile View" class="rounded-2xl w-full object-cover h-[500px]" data-alt="Mobile app interface showing crypto portfolio management" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCiLgOTzsYqAOAAULC5o6nMrpWR_HfhuNAHw2RnLjp-2yS4vuCrwcJa1lT4s-Fr452_CO7IXFbm4TdZUUNqKDFDOb1J4rSpiigO9ZdB2UKv1x4US4ZOa76i21w3HQEBTu09w5wlnNfwJnvNaFO5Ob9tEA5advhtydDdOR7-QHlLZh58lX4_DMVUKNv9j55VtGoVzJaAfO9PASXFiIDLbxjFNx_b8kXmw4xYnJoGrPfe8BEHlvuNzHQwyvAHKbBdHRS5vIr5YmUufXIP"/>
+<p class="text-center mt-6 text-slate-400 font-medium">Responsive Mobile Interface</p>
+</div>
+<div class="glass-card rounded-3xl p-4 lg:p-8">
+<img alt="Component Library" class="rounded-2xl w-full object-cover h-[500px]" data-alt="Close up of UI components and design system elements" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDzMNxtJ9o7eizQwqBZ2bq6kIDxIy50Z1ApJKTVepcNDJCb1jS762UoQdqU6huKiv1D0Yp6n5YTj6stZphkL6IJAFWK8YM5vYkv5K9xW1wMle0Uu2N5qe2ebYQZtSCewIBHML1_Aw8PtC4II-Zd9C6ggo-RojX21YQrliU_pK-TKIuslM6nNNC2puKbFZST3qJIW59fQtQZc2GC5t9Js6DSQFiL-u5nf0PY9JOk4SoSwdfoaSMFCPMc7uFWLKdfLiRRMsEJgeFw6-JM"/>
+<p class="text-center mt-6 text-slate-400 font-medium">Custom Design System</p>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="max-w-[1920px] mx-auto px-8 lg:px-20 py-24">
+<div class="relative overflow-hidden rounded-[2rem] bg-slate-900 border border-white/10 p-12 lg:p-24 text-center">
+<div class="absolute inset-0 opacity-20 pointer-events-none">
+<div class="absolute top-0 left-0 w-full h-full bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-primary/30 via-transparent to-transparent"></div>
+</div>
+<div class="relative z-10 space-y-8 max-w-3xl mx-auto">
+<h2 class="text-4xl lg:text-6xl font-bold tracking-tight">Let's build something <br/> <span class="text-primary italic">extraordinary</span>.</h2>
+<p class="text-slate-400 text-lg">Currently accepting new projects for Q3 &amp; Q4 2024. Whether you're a startup or an established enterprise, let's talk about your next big thing.</p>
+<div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+<button class="w-full sm:w-auto bg-primary text-white px-10 py-4 rounded-xl font-bold hover:scale-105 transition-transform">
+                            Start a Project
+                        </button>
+<button class="w-full sm:w-auto bg-white/5 border border-white/10 text-white px-10 py-4 rounded-xl font-bold hover:bg-white/10 transition-all">
+                            View Portfolio
+                        </button>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="border-t border-white/10 bg-background-dark py-12">
+<div class="max-w-[1920px] mx-auto px-8 lg:px-20">
+<div class="flex flex-col md:flex-row justify-between items-center gap-8">
+<div class="flex items-center gap-3">
+<div class="w-6 h-6 bg-primary rounded flex items-center justify-center">
+<span class="material-symbols-outlined text-white text-xs">terminal</span>
+</div>
+<span class="font-bold">Mustafa Rashid</span>
+</div>
+<div class="flex gap-8 text-sm text-slate-400">
+<a class="hover:text-primary transition-colors" href="#">LinkedIn</a>
+<a class="hover:text-primary transition-colors" href="#">Twitter</a>
+<a class="hover:text-primary transition-colors" href="#">GitHub</a>
+<a class="hover:text-primary transition-colors" href="#">Dribbble</a>
+</div>
+<p class="text-sm text-slate-500">© 2024 Mustafa Rashid. All rights reserved.</p>
+</div>
+</div>
+</footer>
+</body></html>
